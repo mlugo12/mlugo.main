@@ -1,169 +1,299 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miguel Lugo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32x32.png">
 </head>
 
+
 <body>
-
-    <!-- Navigation -->
-    <header>
-        <nav class="navbar">
-
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+  <div class="page-wrapper">
+    <!-- Top Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="brand">Miguel</a>
+        <nav class="nav-links">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#about">About</a>
         </nav>
+      </div>
     </header>
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <p class="intro">Hello, I'm</p>
+    <section class="ruled-section">
+      <div class="container hero">
+        <aside class="identity-panel">
+          <img src="media/id-picture.png" alt="Portrait of Miguel Lugo" class="profile-image" />
+          <h2 class="identity-name">Miguel Lugo</h2>
+          <p class="identity-role">Full Stack Developer</p>
+          <p class="identity-text">New York, NY</p>
+        </aside>
 
-            <h1>Miguel Lugo</h1>
-
-            <h2>Software Developer</h2>
-
-            <p class="hero-description">
-                I build web applications, solve problems, and am eager to create
-                meaningful digital experiences through code.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary-btn">
-                    View Projects
-                </a>
-
-                <a href="#contact" class="btn secondary-btn">
-                    Contact Me
-                </a>
-            </div>
+        <div class="hero-copy">
+          <span class="eyebrow">Full Stack Developer</span>
+          <h1>Building websites that perform.</h1>
+          <p class="lead">
+            Focused on frontend architecture, design systems, and interactive web applications.
+          </p>
         </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <h2 class="section-title">About Me</h2>
-
-        <div class="about-content">
-            <p>
-                I'm a passionate software developer interested in
-                building efficient applications and exploring
-                emerging technologies.
-
-                My technical interests include software development,
-                databases, and machine learning.
-
-                I'm always looking to learn new technologies and
-                improve my problem-solving abilities through hands-on experience.
-            </p>
+    <section id="about" class="ruled-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>About Me</h2>
         </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-        <h2 class="section-title">Skills/Software</h2>
-
-        <div class="skills-container">
-            <div class="skill-card">Python</div>
-            <div class="skill-card">JavaScript/React</div>
-            <div class="skill-card">Java</div>
-            <div class="skill-card">HTML</div>
-            <div class="skill-card">MySQL</div>
-            <div class="skill-card">Git / GitHub</div>
-            <div class="skill-card">Django</div>
-            <div class="skill-card">Axios</div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-        <h2 class="section-title">Featured Projects</h2>
-
-        <div class="projects-container">
-
-            <div class="project-card">
-                <h3>CS Capstone Project – 8020Fit </h3>
-
-                <p>
-                    A fitness webapp that takes users data such as body type, fitness goals, equipment available, 
-                    ingredients available, time constraints, and goals to create a tailored fitness and meal plan for the user.
-                </p>
-
-                <p class="tech-stack">
-                    React/Vite | Python | AWS
-                </p>
-
-                <a href="https://github.com/mlugo12/CS-Capstone-Project-8020Fit" class="project-link">
-                    View Project →
-                </a>
-            </div>
-
-            <div class="project-card">
-                <h3>Smart Surveillance System for Public Safety</h3>
-
-                <p>
-                    Utilized deep learning models such as Conv3D and LSTM, 
-                    evaluating existing datasets to train a program to identify and classify specific activity using video data. 
-                </p>
-
-                <p class="tech-stack">
-                    Python | Pandas | NumPy
-                </p>
-
-                <a href="https://github.com/mlugo12/Smart-Surveillance-System-Project" class="project-link">
-                    View Project →
-                </a>
-            </div>
-
-            <div class="project-card">
-                <h3>Project Three</h3>
-
-                <p>
-                    Showcase a personal project, website,
-                    automation tool, or software application.
-                </p>
-
-                <p class="tech-stack">
-                    HTML | CSS | JavaScript
-                </p>
-
-                <a href="#" class="project-link">
-                    View Project →
-                </a>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <h2 class="section-title">Get In Touch</h2>
-
         <p>
-            Thank you for your time, feel free to reach out!
+          I am a software engineer and designer with a passion for creating intuitive digital experiences. My work focuses on frontend architecture, design systems, and interactive web applications.
         </p>
+      </div>
+    </section>
 
-        <div class="contact-links">
-            <a href="mailto:lugomiguel65@yahoo.com">Email Me</a>
-            <a href="https://github.com/mlugo12" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/in/miguel-lugo-main" target="_blank">LinkedIn</a>
+    <section id="experience" class="ruled-section experience-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Experience</h2>
+          <span>02 ENTRIES</span>
         </div>
+
+        <div class="experience-list">
+          <article class="experience-entry">
+            <div class="experience-date">
+              <time datetime="2026-10">2026-10</time>
+            </div>
+            <div class="experience-content">
+              <p class="experience-company">GeneID Lab</p>
+              <h3>Full-Stack Developer/IT Specialist</h3>
+              <ul>
+                <li>Assisted migrating from an outdated internal system to a more modern future-proof one for easier access for employees and patients.</li>
+                <li>Developed a web application stack involving: Typescript/React, Apache for frontend and Python, Django Rest Frameworks, and MySQL for backend and database. </li>
+                <li>Additionally assisted with workstation setups, system configuration/installation while maintaining proper documentation of process.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-entry">
+            <div class="experience-date">
+              <time datetime="2020-05">2020-05</time> — <time datetime="2024-09">2024-09</time>
+            </div>
+            <div class="experience-content">
+              <p class="experience-company">Hamaspik of Rockland</p>
+              <h3>Technology Tutor</h3>
+              <ul>
+                <li>Developed individualized lesson plans tailored to the child's specific learning needs, cognitive abilities, and behavioral goals.</li>
+                <li>Taught technology skills such as safe internet use, basic programming, and office software, building early digital literacy.</li>
+                <li>Utilized programs such as Code Monkey, Scratch, and Zoom to deliver engaging tech instruction</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Column Project Grid -->
+    <section id="work" class="ruled-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Selected Work</h2>
+        </div>
+        
+        <div class="project-grid">
+
+          <article class="project-card">
+            <div class="card-image" img src="media/WeatherApp.png" alt="Global Weather App"></div>
+            <div class="card-meta">
+              <h3>Global Weather</h3>
+              <p>My weather app built with Typescript/React </p>
+              <div class="project-tags" aria-label="Technologies used">
+                <span>React + Vite</span>
+                <span>TypeScript</span>
+                <span>AWS Amplify</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-image"></div>
+            <div class="card-meta">
+              <h3>8020Fit</h3>
+              <p>Built a multi-user data analytics tool with multiple API backends, react frontend, and AWS amplify database integration.</p>
+              <div class="project-tags" aria-label="Technologies used">
+                <span>React + Vite</span>
+                <span>TypeScript</span>
+                <span>AWS Amplify</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-image"></div>
+            <div class="card-meta">
+              <h3>Smart Surveillance System for Public Safety</h3>
+              <p>Utilized deep learning models such as Conv3D and LSTM, evaluating existing datasets to train a program to identify and classify specific activity using video data.</p>
+              <div class="project-tags" aria-label="Project focus">
+                <span>Conv3D</span>
+                <span>LSTM</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities" class="ruled-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Capabilities</h2>
+        </div>
+
+        <div class="capabilities-list">
+          <div class="capability-row">
+            <h3 class="capability-category">Programming Languages</h3>
+            <ul class="capability-items">
+              <li>Java</li>
+              <li>SQL</li>
+              <li>Python</li>
+              <li>R</li>
+              <li>HTML</li>
+              <li>JavaScript</li>
+              <li>Kotlin</li>
+            </ul>
+          </div>
+
+          <div class="capability-row">
+            <h3 class="capability-category">Data Analysis &amp; Visualization Tools</h3>
+            <ul class="capability-items">
+              <li>MS Excel</li>
+              <li>Tableau</li>
+              <li>MS Visio</li>
+              <li>Google Colab</li>
+              <li>Hadoop</li>
+            </ul>
+          </div>
+
+          <div class="capability-row">
+            <h3 class="capability-category">Machine Learning Frameworks</h3>
+            <ul class="capability-items">
+              <li>TensorFlow</li>
+              <li>Keras</li>
+              <li>NumPy</li>
+            </ul>
+          </div>
+
+          <div class="capability-row">
+            <h3 class="capability-category">Databases</h3>
+            <ul class="capability-items">
+              <li>MongoDB</li>
+              <li>Amazon DynamoDB</li>
+            </ul>
+          </div>
+
+          <div class="capability-row">
+            <h3 class="capability-category">Cloud Platforms</h3>
+            <ul class="capability-items">
+              <li>Amazon Web Services</li>
+              <li>Azure</li>
+              <li>AWS IAM</li>
+              <li>S3</li>
+            </ul>
+          </div>
+
+          <div class="capability-row">
+            <h3 class="capability-category">Development Tools</h3>
+            <ul class="capability-items">
+              <li>GitHub</li>
+              <li>IntelliJ IDEA</li>
+              <li>Android Studio</li>
+              <li>Virtual Machine</li>
+            </ul>
+          </div>
+
+          <div class="capability-row">
+            <h3 class="capability-category">Front-End Technologies</h3>
+            <ul class="capability-items">
+              <li>React</li>
+            </ul>
+          </div>
+
+          <div class="capability-row">
+            <h3 class="capability-category">Domain Skills</h3>
+            <ul class="capability-items">
+              <li>Machine Learning</li>
+              <li>Data Mining</li>
+              <li>Artificial Intelligence</li>
+              <li>Data Visualization</li>
+              <li>Front-end Development</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ruled-section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Contact</h2>
+          </div>
+          
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="card-meta">
+                <h3>Email</h3>
+                <p><a href="mailto:lugomiguel65@yahoo.com">lugomiguel65@yahoo.com</a></p>
+              </div>
+            </article>
+            
+            <article class="project-card">
+              <div class="card-meta">
+                <h3>LinkedIn</h3>
+                <p><a href="https://linkedin.com/in/johndoe" target="_blank" rel="noopener noreferrer">View Profile</a></p>
+              </div>
+            </article>
+          </div>
+        </div>
+    </section>
+
+    <section id="work" class="ruled-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Certifications</h2>
+        </div>
+        
+        <div class="certifications-grid">
+          <article class="certifications-card">
+            <div class="card-meta">
+              <h3>Data Analyst Certificate</h3>
+              <p>Google</p>
+              <p>Full-stack analytics dashboard built with React and TypeScript.</p>
+            </div>
+          </article>
+          <article class="certifications-card">
+            <div class="card-meta">
+              <h3>AWS Cloud Technical Essentials Certificate</h3>
+              <p>Amazon Web Services</p>
+              <p>Full-stack analytics dashboard built with React and TypeScript.</p>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
     <!-- Footer -->
-    <footer>
-        <p>© 2026 Miguel Lugo. All Rights Reserved.</p>
+    <footer id="contact" class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Jane Doe</span>
+        <div class="social-links">
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
     </footer>
-
+  </div>
 </body>
 </html>
